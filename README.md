@@ -62,8 +62,8 @@ OWNER_ID = 'MASUKKAN_ID_TELEGRAM_KAMU_DI_SINI'
 
 📱 Daftar Perintah (Commands)
 Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah berikut:
-
-⚙️ DAFTAR PERINTAH SISTEM:
+"""
+⚙️ *DAFTAR PERINTAH SISTEM:*
     /ping - Cek status laptop (apakah online)
     /info - Cek spesifikasi OS laptop
     /screenshot atau /ss - Ambil screenshot laptop saat ini
@@ -72,7 +72,7 @@ Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah 
     /lock - Kunci layar Windows (Win + L)
     /sleep - Membuat laptop masuk mode sleep
     /hibernate - Membuat laptop masuk mode hibernate
-🚀 KONTROL APLIKASI & BROWSER:
+🚀 *KONTROL APLIKASI & BROWSER:*
       /buka <nama_app> - Membuka aplikasi (Contoh: /buka notepad)
       /tutup <nama_app> - Menutup aplikasi (Contoh: /tutup notepad)
       /youtube - Buka tab baru langsung ke YouTube (Brave)
@@ -89,3 +89,9 @@ Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah 
       /mute - Mute/Unmute audio
       /ambilfile <nama_file> - Mengirim file dari laptop ke Telegram (Contoh: /ambilfile catatan.pdf)
       /cmd <perintah> - Eksekusi perintah terminal/CMD (Contoh: /cmd ipconfig)
+"""
+
+⚠️ Catatan Keamanan
+Jangan pernah mengunggah atau membagikan file bot_laptop.py yang sudah berisi TOKEN dan OWNER_ID asli kamu ke publik/GitHub.
+
+Fitur /foto akan menyalakan lampu indikator kamera selama ±1 detik. Pastikan penutup privasi kamera (privacy shutter) sedang terbuka jika ingin menggunakannya.
