@@ -92,6 +92,6 @@ Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah 
 - `/cmd <perintah>` - Eksekusi perintah terminal/CMD (Contoh: `/cmd ipconfig`)
 
 ⚠️ Catatan Keamanan
-Jangan pernah mengunggah atau membagikan file bot_laptop.py yang sudah berisi TOKEN dan OWNER_ID asli kamu ke publik/GitHub.
+- *`Jangan pernah mengunggah atau membagikan file bot_laptop.py yang sudah berisi TOKEN dan OWNER_ID asli kamu ke publik/GitHub.`*
 
-Fitur /foto akan menyalakan lampu indikator kamera selama ±1 detik. Pastikan penutup privasi kamera (privacy shutter) sedang terbuka jika ingin menggunakannya.
+- *`Fitur /foto akan menyalakan lampu indikator kamera selama ±1 detik. Pastikan penutup privasi kamera (privacy shutter) sedang terbuka jika ingin menggunakannya.`*
