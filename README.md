@@ -60,36 +60,36 @@ OWNER_ID = 'MASUKKAN_ID_TELEGRAM_KAMU_DI_SINI'
    python bot_laptop.py
 2. Jika muncul tulisan "Bot sedang berjalan...", berarti laptop kamu sudah siap menerima perintah!
 
-📱 Daftar Perintah (Commands)
+##📱 Daftar Perintah (Commands)
 Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah berikut:
-"""
-⚙️ *DAFTAR PERINTAH SISTEM:*
-    /ping - Cek status laptop (apakah online)
-    /info - Cek spesifikasi OS laptop
-    /screenshot atau /ss - Ambil screenshot laptop saat ini
-    /foto atau /kamera - Ambil foto dari webcam laptop
-    /baterai atau /battery - Cek persentase baterai
-    /lock - Kunci layar Windows (Win + L)
-    /sleep - Membuat laptop masuk mode sleep
-    /hibernate - Membuat laptop masuk mode hibernate
-🚀 *KONTROL APLIKASI & BROWSER:*
-      /buka <nama_app> - Membuka aplikasi (Contoh: /buka notepad)
-      /tutup <nama_app> - Menutup aplikasi (Contoh: /tutup notepad)
-      /youtube - Buka tab baru langsung ke YouTube (Brave)
-      /youtubemusic - Buka tab baru langsung ke YouTube Music (Brave)
-      /web <alamat_web> - Buka website (Contoh: /web google.com)
-      /nonton <judul_video> - Cari dan nonton video di YouTube (Contoh: /nonton david gadgetin)
-      /music <judul_lagu> - Cari dan putar lagu di YouTube Music (Brave) (Contoh: /music peterpan mungkin nanti)
-      /tutup_tab - Menutup 1 tab browser yang sedang aktif
-      /tutup_chrome - Menutup paksa seluruh jendela Chrome
-      /tutup_brave - Menutup paksa seluruh jendela Brave
-      /pause atau /play - Pause/Resume video atau musik yang sedang menyala
-      /volup - Menaikkan volume 3%
-      /voldown - Menurunkan volume 3%
-      /mute - Mute/Unmute audio
-      /ambilfile <nama_file> - Mengirim file dari laptop ke Telegram (Contoh: /ambilfile catatan.pdf)
-      /cmd <perintah> - Eksekusi perintah terminal/CMD (Contoh: /cmd ipconfig)
-"""
+
+## ⚙️ DAFTAR PERINTAH SISTEM:
+- `/ping` - Cek status laptop (apakah online)
+- `/info` - Cek spesifikasi OS laptop
+- `/screenshot` atau `/ss` - Ambil screenshot laptop saat ini
+- `/foto` atau `/kamera` - Ambil foto dari webcam laptop
+- `/baterai` atau `/battery` - Cek persentase baterai
+- `/lock` - Kunci layar Windows (Win + L)
+- `/sleep` - Membuat laptop masuk mode sleep
+- `/hibernate` - Membuat laptop masuk mode hibernate
+
+## 🚀 KONTROL APLIKASI & BROWSER:
+- `/buka <nama_app>` - Membuka aplikasi (Contoh: `/buka notepad`)
+- `/tutup <nama_app>` - Menutup aplikasi (Contoh: `/tutup notepad`)
+- `/youtube` - Buka tab baru langsung ke YouTube (Brave)
+- `/youtubemusic` - Buka tab baru langsung ke YouTube Music (Brave)
+- `/web <alamat_web>` - Buka website (Contoh: `/web google.com`)
+- `/nonton <judul_video>` - Cari dan nonton video di YouTube (Contoh: `/nonton david gadgetin`)
+- `/music <judul_lagu>` - Cari dan putar lagu di YouTube Music (Brave) (Contoh: `/music peterpan mungkin nanti`)
+- `/tutup_tab` - Menutup 1 tab browser yang sedang aktif
+- `/tutup_chrome` - Menutup paksa seluruh jendela Chrome
+- `/tutup_brave` - Menutup paksa seluruh jendela Brave
+- `/pause` atau `/play` - Pause/Resume video atau musik yang sedang menyala
+- `/volup` - Menaikkan volume 3%
+- `/voldown` - Menurunkan volume 3%
+- `/mute` - Mute/Unmute audio
+- `/ambilfile <nama_file>` - Mengirim file dari laptop ke Telegram (Contoh: `/ambilfile catatan.pdf`)
+- `/cmd <perintah>` - Eksekusi perintah terminal/CMD (Contoh: `/cmd ipconfig`)
 
 ⚠️ Catatan Keamanan
 Jangan pernah mengunggah atau membagikan file bot_laptop.py yang sudah berisi TOKEN dan OWNER_ID asli kamu ke publik/GitHub.
