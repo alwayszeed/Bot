@@ -60,10 +60,10 @@ OWNER_ID = 'MASUKKAN_ID_TELEGRAM_KAMU_DI_SINI'
    python bot_laptop.py
 2. Jika muncul tulisan "Bot sedang berjalan...", berarti laptop kamu sudah siap menerima perintah!
 
-##📱 Daftar Perintah (Commands)
+## 📱 Daftar Perintah (Commands)
 Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah berikut:
 
-## ⚙️ DAFTAR PERINTAH SISTEM:
+⚙️ DAFTAR PERINTAH SISTEM:
 - `/ping` - Cek status laptop (apakah online)
 - `/info` - Cek spesifikasi OS laptop
 - `/screenshot` atau `/ss` - Ambil screenshot laptop saat ini
@@ -73,7 +73,7 @@ Buka chat dengan bot kamu di Telegram, tekan tombol /start, atau ketik perintah 
 - `/sleep` - Membuat laptop masuk mode sleep
 - `/hibernate` - Membuat laptop masuk mode hibernate
 
-## 🚀 KONTROL APLIKASI & BROWSER:
+🚀 KONTROL APLIKASI & BROWSER:
 - `/buka <nama_app>` - Membuka aplikasi (Contoh: `/buka notepad`)
 - `/tutup <nama_app>` - Menutup aplikasi (Contoh: `/tutup notepad`)
 - `/youtube` - Buka tab baru langsung ke YouTube (Brave)
